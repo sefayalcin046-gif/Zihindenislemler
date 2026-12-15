@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Sefa Hoca ile Matematik Daha Eğlenceli</title>
+<meta name="claude:search" content="Sefa Hoca ile Matematik Daha Eğlenceli: 5. sınıf zihinden çarpma ve bölme soru oyunu. Öğrenci roketi doğru cevaplarla Ay'a ulaştırır. Renkli, çocuklara yönelik quiz oyunu; sorular her oyunda rastgele değişir.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg1:#5b3df5;--bg2:#1fb6ff;--card:#fff;--ink:#2a2350;--mut:#6b6590;--ok:#22b573;--bad:#ef476f;--sun:#ffd23f;--opt:#f1ecff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root:not([data-theme="light"]){}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#2a1a7a;--bg2:#0c4f80;--card:#241f45;--ink:#f3f0ff;--mut:#b9b2e0;--opt:#322b60}}
+:root[data-theme="dark"]{--bg1:#2a1a7a;--bg2:#0c4f80;--card:#241f45;--ink:#f3f0ff;--mut:#b9b2e0;--opt:#322b60}
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{font-family:'Baloo 2','Trebuchet MS',Arial,sans-serif;background:linear-gradient(160deg,var(--bg1),var(--bg2));color:var(--ink);overflow-x:hidden}
+body::before{content:"✨ ⭐ 🌙 ✨ ⭐ 🪐 ✨";position:fixed;inset:0;font-size:28px;opacity:.25;letter-spacing:60px;line-height:140px;pointer-events:none;word-break:break-all;overflow:hidden}
+.wrap{max-width:780px;margin:0 auto;padding:12px 14px 30px;position:relative}
+h1{margin:6px 0 0;text-align:center;color:#fff;font-size:clamp(24px,5vw,38px);text-shadow:0 3px 0 rgba(0,0,0,.25);line-height:1.1}
+.sub{text-align:center;color:var(--sun);font-weight:700;font-size:clamp(15px,3vw,20px);margin-bottom:10px}
+.card{background:var(--card);border-radius:26px;padding:18px;box-shadow:0 8px 0 rgba(0,0,0,.2);margin-top:10px}
+.hide{display:none!important}
+.mascot{display:flex;gap:12px;align-items:center}
+.face{font-size:64px;animation:bob 2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px) rotate(4deg)}}
+.bubble{background:var(--opt);border-radius:18px;padding:10px 14px;font-size:clamp(16px,3vw,21px);font-weight:600;flex:1}
+input{font:inherit;font-size:22px;padding:8px 14px;border-radius:14px;border:3px solid var(--bg1);width:100%;margin:10px 0;background:var(--card);color:var(--ink)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 12px}
+.chip{flex:1;min-width:120px;padding:10px;border-radius:16px;border:3px solid var(--bg1);background:var(--card);color:var(--ink);font:inherit;font-weight:700;font-size:18px;cursor:pointer}
+.chip.on{background:var(--bg1);color:#fff}
+.btn{display:block;width:100%;font:inherit;font-weight:800;font-size:clamp(20px,4vw,26px);padding:12px;border:0;border-radius:20px;background:var(--sun);color:#3a2b00;box-shadow:0 6px 0 #d9a800;cursor:pointer}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #d9a800}
+.top{display:flex;justify-content:space-between;align-items:center;color:#fff;font-weight:800;font-size:clamp(18px,3.5vw,24px)}
+.track{position:relative;height:46px;margin:8px 4px 4px;background:rgba(255,255,255,.25);border-radius:30px}
+.fill{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(90deg,#ffd23f,#ff9f1c);border-radius:30px;transition:width .6s}
+.rocket{position:absolute;top:-6px;font-size:40px;transition:left .6s;transform:rotate(45deg)}
+.moon{position:absolute;right:-4px;top:-10px;font-size:44px}
+.q{font-size:clamp(28px,7vw,48px);font-weight:800;text-align:center;margin:6px 0 14px;line-height:1.2}
+.q.sm{font-size:clamp(18px,3.6vw,26px);text-align:left}
+.steps{background:var(--opt);border:4px dashed var(--bg1);border-radius:18px;padding:10px 16px;margin:8px auto;max-width:360px;font-size:clamp(22px,5vw,32px);font-weight:700;text-align:center}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.opt{font:inherit;font-weight:800;font-size:clamp(22px,5vw,34px);padding:16px 8px;border-radius:20px;border:0;background:var(--opt);color:var(--ink);box-shadow:0 6px 0 rgba(0,0,0,.15);cursor:pointer;text-align:center;min-height:70px}
+.opt.t{font-size:clamp(16px,3.4vw,22px);text-align:left;font-weight:600}
+.opt:active{transform:translateY(4px)}
+.opt.bad{background:var(--bad);color:#fff;opacity:.6;pointer-events:none}
+.opt.good{background:var(--ok);color:#fff}
+.tag{display:inline-block;background:var(--bg1);color:#fff;border-radius:12px;padding:2px 12px;font-size:16px;font-weight:700}
+.big{font-size:80px;text-align:center}
+.stars{font-size:54px;text-align:center}
+.stat{display:flex;gap:8px;margin:10px 0}.stat div{flex:1;background:var(--opt);border-radius:16px;padding:8px;text-align:center;font-weight:700}
+.stat b{display:block;font-size:30px}
+.pop{position:fixed;top:-40px;font-size:34px;animation:fall 2.4s linear forwards;pointer-events:none}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+.shake{animation:sh .3s}@keyframes sh{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>🧑‍🏫 Sefa Hoca ile<br>Matematik Daha Eğlenceli!</h1>
+<div class="sub">Zihinden Çarpma ve Bölme Macerası 🚀</div>
+
+<div id="start" class="card">
+ <div class="mascot"><div class="face">🧑‍🏫</div><div class="bubble">Merhaba şampiyon! Roketin yakıtı doğru cevaplarla dolar. 12 soruyu bilirsen roketi <b>Ay'a</b> ulaştırırsın! 🌙</div></div>
+ <input id="nm" placeholder="Adın ne? ✏️" maxlength="20">
+ <div class="chips" id="chips">
+  <button class="chip on" data-m="all">🎲 Karışık</button>
+  <button class="chip" data-m="c">✖️ Çarpma</button>
+  <button class="chip" data-m="b">➗ Bölme</button>
+ </div>
+ <button class="btn" id="go">Başla! 🚀</button>
+</div>
+
+<div id="game" class="hide">
+ <div class="top"><span id="hearts"></span><span id="qn"></span><span>⭐ <span id="sc">0</span></span></div>
+ <div class="track"><div class="fill" id="fill" style="width:0"></div><div class="rocket" id="rk">🚀</div><div class="moon">🌙</div></div>
+ <div class="card" id="qc">
+  <span class="tag" id="tg"></span>
+  <div id="qbox"></div>
+  <div class="opts" id="opts"></div>
+  <div class="mascot" style="margin-top:14px"><div class="face" style="font-size:48px">🧑‍🏫</div><div class="bubble" id="say">Hadi bakalım, zihinden hesapla!</div></div>
+  <button class="btn hide" id="nx" style="margin-top:12px">Devam 🚀</button>
+ </div>
+</div>
+
+<div id="end" class="card hide"></div>
+</div>
+
+<script>
+const f=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0');
+const R=(a,b)=>Math.floor(Math.random()*(b-a+1))+a;
+const pick=a=>a[R(0,a.length-1)];
+const sh=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1]);
+const $=id=>document.getElementById(id);
+function N(q,ans,cands,hint,tag,html){const s=new Set([ans]);sh(cands).forEach(c=>{if(c>0&&s.size<4)s.add(c)});let g=0;while(s.size<4&&g++<50)s.add(Math.max(1,ans+pick([-1,1])*R(1,5)*pick([1,10])));
+ return{q,html,tag,hint,opts:sh([...s]).map(f),ci:f(ans)}}
+function T(q,ok,bad,hint,tag,html,small){return{q,html,tag,hint,small,opts:sh([ok,...sh(bad).slice(0,3)]),ci:ok,t:1}}
+const G=[];
+// çarpma
+G.push({k:'c',g(){const a=R(11,99),k=pick([10,100,1000]);return N(`${a} × ${f(k)} = ?`,a*k,[a*k*10,a*k/10,a*(k+1),a+k],`${f(k)} sayısında ${String(k).length-1} sıfır var. Sıfırları sayının sonuna ekle!`,'10-100-1000 ile çarpma')}});
+G.push({k:'c',g(){const a=R(12,98);return N(`${a} × 5 = ?`,a*5,[a*10,a*5+10,a*5-10,a*2],`5 ile çarpma: önce 10 ile çarp (${a*10}), sonra 2'ye böl.`,'5 ile zihinden çarpma')}});
+G.push({k:'c',g(){const a=R(12,60);return N(`${a} × 8 = ?`,a*8,[a*4,a*8+20,a*8-10,a*16],`8 ile çarpma: sayının 3 defa 2 katını al. ${a}→${a*2}→${a*4}→${a*8}`,'8 ile zihinden çarpma')}});
+G.push({k:'c',g(){const a=R(12,99);return N(`${a} × 9 = ?`,a*9,[a*10,a*9+10,a*9-10,a*8],`9 ile çarpma: önce 10 ile çarp (${a*10}), sonra sayıyı (${a}) çıkar.`,'9 ile zihinden çarpma')}});
+G.push({k:'c',g(){const a=pick([12,14,16,18,22,24,26,28,32,34,36,42,44,46,48]),b=pick([6,15,25,35,45]);return N(`${a} × ${b} = ?`,a*b,[a*b+a,a*b-a,a*b+10,a*b*2],`Çift sayı: ${a} yarısı ${a/2} olsun, ${b} ise 2 katı ${b*2} olsun. ${a/2} × ${b*2} = ?`,'Çift sayı ile çarpma')}});
+G.push({k:'c',g(){const a=R(23,79),t=R(1,3)*10,o=R(2,9),b=t+o;return N(`${a} × ${b} = ?`,a*b,[a*t+a,a*b+10,a*b-10,a*t],`${b} = ${t} + ${o}. Önce ${a} × ${t} = ${a*t}, sonra ${a} × ${o} = ${a*o}, ikisini topla.`,'Onluk-birlik ayırarak çarpma')}});
+// bölme
+G.push({k:'b',g(){const a=R(2,99),k=pick([10,100,1000]);return N(`${f(a*k)} ÷ ${f(k)} = ?`,a,[a*10,a*100,a+k/10,a+1],`Bölenin sıfırı kadar sıfırı bölünenden sil! ${f(k)} → ${String(k).length-1} sıfır.`,'10-100-1000 ile bölme')}});
+G.push({k:'b',g(){const x=R(12,99),n=x*5;return N(`${n} ÷ 5 = ?`,x,[x*2,x+10,x-1,x*10],`5'e bölme: önce 2 ile çarp (${n*2}), sonra 10'a böl.`,'5 ile zihinden bölme')}});
+G.push({k:'b',g(){const x=R(2,30),n=x*25;return N(`${f(n)} ÷ 25 = ?`,x,[x*4,x+10,x*2,x+4],`25'e bölme: önce 4 ile çarp (${f(n*4)}), sonra 100'e böl.`,'25 ile zihinden bölme')}});
+// adımlar
+G.push({k:'x',g(){const t=R(0,3);
+ if(t==0){const a=R(12,98);return T('Buna göre işlem aşağıdakilerden hangisidir?',`${a} × 5`,[`${a} × 10`,`${a} × 15`,`${a} × 20`],`Önce 10 ile çarpıp 2'ye bölmek = 5 ile çarpmaktır.`,'Adımlardan işlemi bul',`<div class="steps">${a} × 10 = ${a*10}<br>${a*10} ÷ 2 = ${a*5}</div><div class="q sm">Yukarıda bir çarpma işleminin zihinden yapılışının adımları verilmiştir.</div>`,1)}
+ if(t==1){const a=R(12,60);return N('Buna göre ▲ yerine yazılması gereken sayı kaçtır?',9,[8,10,11,19],'Sayının 10 katından kendisi çıkarılırsa 9 katı bulunur.','Adımlardan ▲ sayısını bul',`<div class="steps">${a} × ▲ = ?<br>${a} × 10 = ${a*10}<br>${a*10} − ${a} = ${a*9}</div>`)}
+ if(t==2){const n=5*R(12,60);return T('Buna göre işlem aşağıdakilerden hangisidir?',`${n} ÷ 5`,[`${n} ÷ 10`,`${n} ÷ 2`,`${n} ÷ 4`],`2 ile çarpıp 10'a bölmek = 5'e bölmektir.`,'Adımlardan işlemi bul',`<div class="steps">${n} × 2 = ${n*2}<br>${n*2} ÷ 10 = ${n/5}</div><div class="q sm">Yukarıda bir bölme işleminin zihinden yapılışının adımları verilmiştir.</div>`,1)}
+ const n=25*R(4,30);return T('Buna göre işlem aşağıdakilerden hangisidir?',`${n} ÷ 25`,[`${n} ÷ 4`,`${n} ÷ 5`,`${n} ÷ 100`],`4 ile çarpıp 100'e bölmek = 25'e bölmektir.`,'Adımlardan işlemi bul',`<div class="steps">${n} × 4 = ${n*4}<br>${n*4} ÷ 100 = ${n/25}</div>`,1)}});
+// doğru ifade
+G.push({k:'x',g(){const mk=ok=>{const t=R(0,2);let a,k,v;
+ if(t==0){a=R(2,99);k=pick([10,100,1000]);v=a*k;return`${a} × ${f(k)} = ${f(ok?v:pick([v*10,v/10]))}`}
+ if(t==1){a=R(2,99);k=pick([10,100,1000]);return`${f(a*k)} ÷ ${f(k)} = ${ok?a:pick([a*10,a*100,a+10])}`}
+ a=R(12,60)*2;v=a*5;return`${a} × 5 = ${ok?v:pick([v+10,v*2,v-5])}`};
+ const ok=mk(true),s=new Set();while(s.size<3){const w=mk(false);if(w!==ok)s.add(w)}
+ return T('Aşağıda verilen işlemlerden hangisi doğrudur?',ok,[...s],'Her işlemi tek tek zihinden kontrol et. Sıfırlara dikkat!','Doğru işlemi bul',null)}});
+// yöntem
+const C=[
+['Bir sayının 9 katını bulmak için hangisi yapılabilir?','Sayının 10 katı bulunup sayının kendisi çıkarılır.',['Sayının 20 katı bulunup sayının kendisi çıkarılır.','Sayının 10 katı bulunup 9 çıkarılır.','Sayının 10 katı bulunup sayının kendisi eklenir.'],'9 = 10 − 1 olduğu için 10 katından sayıyı çıkarız.'],
+['Bir sayıyı 5 ile zihinden çarpmak için hangisi yapılır?',"Sayı 10 ile çarpılıp 2'ye bölünür.",["Sayı 10 ile çarpılıp 5 eklenir.","Sayı 2 ile çarpılıp 10'a bölünür.","Sayı 100 ile çarpılıp 2'ye bölünür."],'5 = 10 ÷ 2'],
+['Bir sayıyı 8 ile zihinden çarpmak için hangisi yapılır?',"Sayının 3 defa 2 katı alınır.",["Sayının 2 defa 2 katı alınır.","Sayının 4 defa 2 katı alınır.","Sayı 10 ile çarpılıp 2 çıkarılır."],'2 × 2 × 2 = 8'],
+['ABC ÷ 25 işlemini zihinden yapmak için hangisi yapılır?',"ABC sayısı 4 ile çarpılıp 100'e bölünür.",["ABC sayısı 5'e bölünüp 2 ile çarpılır.","ABC sayısı 100 ile çarpılıp 6'ya bölünür.","ABC sayısı iki defa 5 ile çarpılır."],'25 × 4 = 100'],
+['ABC ÷ 5 işlemini zihinden yapmak için hangisi yapılır?',"ABC sayısı 2 ile çarpılıp 10'a bölünür.",["ABC sayısı 10 ile çarpılıp 2'ye bölünür.","ABC sayısı 4 ile çarpılıp 100'e bölünür.","ABC sayısı 5 ile çarpılır."],'5 × 2 = 10']];
+G.push({k:'x',g(){const c=pick(C);return T(c[0],c[1],c[2],c[3],'Yöntemi seç',null,1)}});
+
+let S;
+const heart=()=>'❤️'.repeat(S.h)+'🤍'.repeat(5-S.h);
+let mode='all';
+document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));b.classList.add('on');mode=b.dataset.m});
+$('go').onclick=()=>{S={name:$('nm').value.trim(),i:0,h:5,sc:0,ok:0,bad:0,st:0,bs:0,first:true,done:false,pool:G.filter(x=>mode=='all'||x.k==mode||x.k=='x')};
+ $('start').classList.add('hide');$('end').classList.add('hide');$('game').classList.remove('hide');next()};
+const SAYOK=['Harikasın! 🎉','Süper! Roket hızlandı! 🚀','Aferin sana! ⭐','Tam isabet! 🎯','Matematik dehası! 🧠'];
+const SAYBAD=['Olsun, bir daha dene! 💪','Az kaldı, ipucuna bak! 🔍','Yakındın! Tekrar dene 😊'];
+function next(){
+ if(S.i>=12)return fin(true);
+ S.first=true;S.done=false;
+ const w=pick(S.pool),q=w.g();S.q=q;
+ $('qn').textContent=`Soru ${S.i+1}/12`;$('hearts').textContent=heart();$('sc').textContent=S.sc;
+ $('tg').textContent=q.tag;
+ $('qbox').innerHTML=(q.html||'')+`<div class="q ${q.small&&!q.html?'sm':''} ${q.html?'sm':''}">${q.html?(q.q.length>0&&!q.html.includes('sm">')?q.q:''):q.q}</div>`;
+ if(q.html&&q.html.includes('sm">'))$('qbox').innerHTML+=`<div class="q sm"><b>${q.q}</b></div>`;
+ $('opts').innerHTML='';
+ q.opts.forEach(o=>{const b=document.createElement('button');b.className='opt'+(q.t?' t':'');b.textContent=o;b.onclick=()=>ans(b,o);$('opts').appendChild(b)});
+ $('nx').classList.add('hide');$('say').textContent='Hadi bakalım, zihinden hesapla!';
+ const p=S.i/12;$('fill').style.width=(p*92+4)+'%';$('rk').style.left=`calc(${p*100}% - ${p*40}px)`;
+}
+function ans(b,o){
+ if(S.done)return;
+ if(o===S.q.ci){S.done=true;b.classList.add('good');
+  const gain=S.first?10+S.st*2:5;S.sc+=gain;if(S.first){S.ok++;S.st++;S.bs=Math.max(S.bs,S.st)}
+  $('say').textContent=pick(SAYOK)+(S.first&&S.st>1?` ${S.st} seri doğru! 🔥`:'')+` (+${gain})`;
+  $('sc').textContent=S.sc;S.i++;
+  const p=S.i/12;$('fill').style.width=(p*92+4)+'%';$('rk').style.left=`calc(${p*100}% - ${p*40}px)`;
+  if(S.i>=12){burst();$('nx').textContent='Ay\'a ulaş! 🌙'}else $('nx').textContent='Devam 🚀';
+  $('nx').classList.remove('hide');$('nx').onclick=next;
+ }else{
+  b.classList.add('bad');$('qc').classList.remove('shake');void $('qc').offsetWidth;$('qc').classList.add('shake');
+  S.h--;S.bad++;S.st=0;S.first=false;$('hearts').textContent=heart();
+  $('say').innerHTML=pick(SAYBAD)+'<br>💡 <b>İpucu:</b> '+S.q.hint;
+  if(S.h<=0){S.done=true;setTimeout(()=>fin(false),1800)}
+ }
+}
+function burst(){const e=['🎉','⭐','🌟','🎊','🚀','🪐'];for(let i=0;i<30;i++){const s=document.createElement('div');s.className='pop';s.textContent=pick(e);s.style.left=R(0,95)+'vw';s.style.animationDelay=(Math.random()*1.2)+'s';document.body.appendChild(s);setTimeout(()=>s.remove(),4000)}}
+function fin(win){
+ $('game').classList.add('hide');const e=$('end');e.classList.remove('hide');
+ const n=S.name?S.name:'Şampiyon';
+ const stars=win?(S.bad<=2?3:S.bad<=6?2:1):0;
+ if(win)burst();
+ e.innerHTML=`<div class="big">${win?'🌙🚀':'⛽'}</div>
+ <div class="q">${win?`Tebrikler ${n}!<br>Ay'a ulaştın!`:`Yakıt bitti ${n}!<br>Ama pes yok!`}</div>
+ <div class="stars">${'⭐'.repeat(stars)}${'☆'.repeat(3-stars)}</div>
+ <div class="stat"><div><b>${S.sc}</b>puan</div><div><b>${S.ok}</b>ilk seferde doğru</div><div><b>${S.bs}</b>en uzun seri</div></div>
+ <div class="mascot"><div class="face" style="font-size:48px">🧑‍🏫</div><div class="bubble">${win?'Çok güzel çalıştın! Ekran görüntüsü alıp bana gönder 📸 Sonra rekor kırmayı dene!':'Hatalarından öğrenirsin! İpuçlarını hatırla ve yeniden dene 💪'}</div></div>
+ <button class="btn" style="margin-top:12px" id="again">Yeniden Oyna 🔄</button>`;
+ $('again').onclick=()=>{e.classList.add('hide');$('start').classList.remove('hide')};
+}
+</script>
+</body>
+</html>
